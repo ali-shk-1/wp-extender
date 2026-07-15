@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/blog-posts",
+	"version": "1.0.0",
+	"title": "Blog Posts",
+	"category": "wpext",
+	"icon": "admin-post",
+	"description": "Latest blog posts grid with badge and see-all button.",
+	"keywords": ["blog", "posts", "news", "articles"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"badge": { "type": "string", "default": "OUR BLOGS" },
+		"title": { "type": "string", "default": "See Our Latest Blogs" },
+		"seeAllText": { "type": "string", "default": "See All Blogs" },
+		"seeAllUrl": { "type": "string", "default": "/blog" },
+		"readMoreText": { "type": "string", "default": "Read More" },
+		"columns": { "type": "number", "default": 3 },
+		"perPage": { "type": "number", "default": 3 },
+		"category": { "type": "string", "default": "" },
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		}
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/BlogPosts/index.js",
+	"editorStyle": "file:../../build/Blocks/BlogPosts/index.css",
+	"style": "file:../../build/Blocks/BlogPosts/style-index.css",
+	"render": "file:./render.php"
+}

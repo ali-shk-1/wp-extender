@@ -1,0 +1,16 @@
+{
+	"name": "wp-extender-blocks",
+	"version": "1.0.0",
+	"description": "Custom Gutenberg block library for WP Extender",
+	"author": "WP Extender",
+	"license": "GPL-2.0-or-later",
+	"scripts": {
+		"build": "wp-scripts build --webpack-copy-php",
+		"start": "wp-scripts start --webpack-copy-php",
+		"format": "wp-scripts format",
+		"lint:js": "wp-scripts lint-js"
+	},
+	"devDependencies": {
+		"@wordpress/scripts": "^30.10.0"
+	}
+}

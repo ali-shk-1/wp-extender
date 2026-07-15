@@ -1,0 +1,4 @@
+.wpext-block--quality-features.is-selected {
+	outline: 2px dashed var(--wpext-primary, #7c5cfc);
+	outline-offset: 4px;
+}

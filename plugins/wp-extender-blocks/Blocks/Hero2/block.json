@@ -1,0 +1,48 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/hero-2",
+	"version": "1.0.0",
+	"title": "Hero 2",
+	"category": "wpext",
+	"icon": "slides",
+	"description": "Two-column hero with orbit tags and dual CTA buttons.",
+	"keywords": ["hero", "banner", "orbit"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "Helping Users and Businesses Succeed with Smarter WordPress Plugins" },
+		"description": { "type": "string", "default": "We build powerful, easy-to-use WordPress plugins that help you create, manage, and grow your website with confidence." },
+		"buttonText": { "type": "string", "default": "Premium Plugins" },
+		"buttonUrl": { "type": "string", "default": "#" },
+		"buttonTextSecondary": { "type": "string", "default": "Free Plugins" },
+		"buttonUrlSecondary": { "type": "string", "default": "#" },
+		"centerLabel": { "type": "string", "default": "WP Extender" },
+		"centerImageUrl": { "type": "string", "default": "" },
+		"centerImageId": { "type": "number", "default": 0 },
+		"orbitItems": {
+			"type": "array",
+			"default": [
+				{ "label": "Video Player", "icon": "▶", "color": "#7c5cfc" },
+				{ "label": "3D Viewer", "icon": "📦", "color": "#720eec" },
+				{ "label": "PDF Poster", "icon": "📄", "color": "#9b7bfa" },
+				{ "label": "Audio Player", "icon": "🔊", "color": "#a78bfa" },
+				{ "label": "Blocks", "icon": "🧩", "color": "#720eec" }
+			]
+		},
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"textColor": { "type": "string", "default": "#1f2937" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		}
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/Hero2/index.js",
+	"editorStyle": "file:../../build/Blocks/Hero2/index.css",
+	"style": "file:../../build/Blocks/Hero2/style-index.css",
+	"render": "file:./render.php"
+}

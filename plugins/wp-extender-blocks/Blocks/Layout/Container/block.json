@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/container",
+	"version": "1.0.0",
+	"title": "Container",
+	"category": "wpext-layout",
+	"icon": "align-center",
+	"description": "Centered content container with max-width control.",
+	"keywords": ["container", "layout", "wrapper"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"maxWidth": { "type": "string", "default": "1200" },
+		"backgroundColor": { "type": "string", "default": "" },
+		"textColor": { "type": "string", "default": "" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "0", "right": "24", "bottom": "0", "left": "24" }
+		},
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../../build/Blocks/Layout/Container/index.js",
+	"editorStyle": "file:../../../build/Blocks/Layout/Container/index.css",
+	"style": "file:../../../build/Blocks/Layout/Container/style-index.css",
+	"render": "file:./render.php"
+}

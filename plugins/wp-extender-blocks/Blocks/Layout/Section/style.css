@@ -1,0 +1,8 @@
+.wpext-block--section {
+	width: 100%;
+}
+
+.wpext-block--section .wpext-section__inner {
+	max-width: 1400px;
+	margin: 0 auto;
+}

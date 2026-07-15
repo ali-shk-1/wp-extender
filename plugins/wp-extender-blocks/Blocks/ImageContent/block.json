@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/image-content",
+	"version": "1.0.0",
+	"title": "Image + Content",
+	"category": "wpext",
+	"icon": "align-pull-left",
+	"description": "Two-column section with image and content. Switch image to left or right.",
+	"keywords": ["image", "content", "columns", "media", "split"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "Your heading goes here" },
+		"subtitle": { "type": "string", "default": "" },
+		"description": { "type": "string", "default": "Add a short description for this section. You can explain your product, feature, or story in a few sentences." },
+		"buttonText": { "type": "string", "default": "Learn more" },
+		"buttonUrl": { "type": "string", "default": "#" },
+		"buttonTextSecondary": { "type": "string", "default": "" },
+		"buttonUrlSecondary": { "type": "string", "default": "" },
+		"imageUrl": { "type": "string", "default": "" },
+		"imageId": { "type": "number", "default": 0 },
+		"imageAlt": { "type": "string", "default": "" },
+		"imagePosition": { "type": "string", "default": "left" },
+		"verticalAlign": { "type": "string", "default": "center" },
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"textColor": { "type": "string", "default": "#1f2937" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		},
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/ImageContent/index.js",
+	"editorStyle": "file:../../build/Blocks/ImageContent/index.css",
+	"style": "file:../../build/Blocks/ImageContent/style-index.css",
+	"render": "file:./render.php"
+}

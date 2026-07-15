@@ -1,0 +1,58 @@
+/*
+Theme Name: WP Extender
+Theme URI: https://wpextender.com
+Author: WP Extender
+Description: Lightweight block theme with Site Editor layouts and WooCommerce support. No parent theme required.
+Version: 3.0.0
+Requires at least: 6.4
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+Text Domain: wp-extender
+Tags: full-site-editing, block-patterns, woocommerce, e-commerce
+*/
+
+/* Header & footer */
+.wpext-site-header {
+	border-bottom: 1px solid var(--wp--preset--color--border, #e5e7eb);
+}
+
+/* WooCommerce — classic templates */
+.woocommerce a.button,
+.woocommerce button.button,
+.woocommerce input.button,
+.woocommerce #respond input#submit {
+	background-color: var(--wp--preset--color--primary, #00b37a);
+	color: #fff;
+	border-radius: 6px;
+	font-weight: 600;
+	padding: 0.6em 1.2em;
+}
+
+.woocommerce a.button:hover,
+.woocommerce button.button:hover,
+.woocommerce input.button:hover {
+	background-color: var(--wp--preset--color--primary-dark, #009966);
+	color: #fff;
+}
+
+.woocommerce ul.products li.product .price {
+	color: var(--wp--preset--color--primary, #00b37a);
+	font-weight: 600;
+}
+
+/* WooCommerce — block checkout/cart */
+.wc-block-components-button,
+.wc-block-cart__submit-button,
+.wc-block-checkout__actions_row .wc-block-components-button {
+	border-radius: 6px;
+	font-weight: 600;
+}
+
+.wc-block-grid__product-title {
+	font-weight: 600;
+}
+
+/* Layout helpers */
+.wp-block-post-content > .alignfull {
+	max-width: none;
+}

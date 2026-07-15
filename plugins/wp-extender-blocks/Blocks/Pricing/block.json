@@ -1,0 +1,59 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/pricing",
+	"version": "1.0.0",
+	"title": "Pricing",
+	"category": "wpext-woocommerce",
+	"icon": "money-alt",
+	"description": "Two pricing cards from WooCommerce product IDs. Cards appear only when a product ID is set.",
+	"keywords": ["pricing", "woocommerce", "products", "plans"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"footerNote": {
+			"type": "string",
+			"default": "*Grab the special discount and unlock up to 30% discount on the first-year license!"
+		},
+		"products": {
+			"type": "array",
+			"default": [
+				{
+					"productId": 0,
+					"title": "",
+					"subtitle": "",
+					"featured": false,
+					"badge": "",
+					"priceSuffix": "/year",
+					"features": ["1 Year Plugin Update", "1 Year Priority Support", "All Features Included"],
+					"buttonText": "Buy Now"
+				},
+				{
+					"productId": 0,
+					"title": "",
+					"subtitle": "",
+					"featured": true,
+					"badge": "Most Popular",
+					"priceSuffix": "/year",
+					"features": ["1 Year Plugin Update", "1 Year Priority Support", "All Features Included"],
+					"buttonText": "Buy Now"
+				}
+			]
+		},
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"textColor": { "type": "string", "default": "#1f2937" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		},
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/Pricing/index.js",
+	"editorStyle": "file:../../build/Blocks/Pricing/index.css",
+	"style": "file:../../build/Blocks/Pricing/style-index.css",
+	"render": "file:./render.php"
+}

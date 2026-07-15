@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/hero",
+	"version": "1.0.0",
+	"title": "Hero",
+	"category": "wpext",
+	"icon": "cover-image",
+	"description": "Large hero section with title, description, buttons and image.",
+	"keywords": ["hero", "banner", "header"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "We Build Tools That Help You Grow Online" },
+		"subtitle": { "type": "string", "default": "Trusted by over 12 million businesses" },
+		"description": { "type": "string", "default": "WP Extender provides a unified ecosystem to design faster, sell more, and grow smarter." },
+		"badge": { "type": "string", "default": "" },
+		"buttonText": { "type": "string", "default": "Explore the Ecosystem" },
+		"buttonUrl": { "type": "string", "default": "#" },
+		"buttonTextSecondary": { "type": "string", "default": "" },
+		"buttonUrlSecondary": { "type": "string", "default": "" },
+		"imageUrl": { "type": "string", "default": "" },
+		"imageId": { "type": "number", "default": 0 },
+		"imageAlt": { "type": "string", "default": "" },
+		"backgroundColor": { "type": "string", "default": "#f9fafb" },
+		"textColor": { "type": "string", "default": "#1f2937" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		},
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/Hero/index.js",
+	"editorStyle": "file:../../build/Blocks/Hero/index.css",
+	"style": "file:../../build/Blocks/Hero/style-index.css",
+	"render": "file:./render.php"
+}

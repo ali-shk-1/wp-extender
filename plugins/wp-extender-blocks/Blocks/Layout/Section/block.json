@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/section",
+	"version": "1.0.0",
+	"title": "Section",
+	"category": "wpext-layout",
+	"icon": "layout",
+	"description": "Full-width layout section. Drop any blocks inside.",
+	"keywords": ["section", "layout", "wrapper"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "" },
+		"subtitle": { "type": "string", "default": "" },
+		"backgroundColor": { "type": "string", "default": "" },
+		"textColor": { "type": "string", "default": "" },
+		"backgroundImageUrl": { "type": "string", "default": "" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		},
+		"align": { "type": "string", "default": "full" },
+		"tagName": { "type": "string", "default": "section" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../../build/Blocks/Layout/Section/index.js",
+	"editorStyle": "file:../../../build/Blocks/Layout/Section/index.css",
+	"style": "file:../../../build/Blocks/Layout/Section/style-index.css",
+	"render": "file:./render.php"
+}

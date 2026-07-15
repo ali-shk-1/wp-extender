@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/dynamic-hero",
+	"version": "1.0.0",
+	"title": "Dynamic Hero",
+	"category": "wpext",
+	"icon": "cover-image",
+	"description": "Dark hero section with highlighted title and product screenshot.",
+	"keywords": ["hero", "dynamic", "dark", "product"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "Build dynamic WordPress websites" },
+		"titleHighlight": { "type": "string", "default": "with no code" },
+		"description": { "type": "string", "default": "Add custom post types, taxonomies, relations, options pages, forms and create dynamic page templates with dozens of widgets, without any coding skills." },
+		"buttonText": { "type": "string", "default": "Learn more" },
+		"buttonUrl": { "type": "string", "default": "#" },
+		"imageUrl": { "type": "string", "default": "" },
+		"imageId": { "type": "number", "default": 0 },
+		"imageAlt": { "type": "string", "default": "" },
+		"accentColor": { "type": "string", "default": "#9d68f8" },
+		"backgroundColor": { "type": "string", "default": "#0f1424" },
+		"textColor": { "type": "string", "default": "#ffffff" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		},
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/DynamicHero/index.js",
+	"editorStyle": "file:../../build/Blocks/DynamicHero/index.css",
+	"style": "file:../../build/Blocks/DynamicHero/style-index.css",
+	"render": "file:./render.php"
+}

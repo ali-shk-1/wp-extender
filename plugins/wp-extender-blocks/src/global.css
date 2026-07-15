@@ -1,0 +1,70 @@
+:root {
+	--wpext-primary: #7c5cfc;
+	--wpext-primary-dark: #720eec;
+	--wpext-primary-light: #f0ecfe;
+	--wpext-secondary: #720eec;
+	--wpext-text: #1f2937;
+	--wpext-text-muted: #6b7280;
+	--wpext-bg: #ffffff;
+	--wpext-bg-alt: #f9fafb;
+	--wpext-border: #e5e7eb;
+	--wpext-radius: 12px;
+	--wpext-radius-lg: 20px;
+	--wpext-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.wpext-btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 12px 28px;
+	border-radius: 8px;
+	font-weight: 600;
+	font-size: 1rem;
+	text-decoration: none;
+	transition: background-color 0.2s ease, transform 0.2s ease;
+	cursor: pointer;
+	border: none;
+}
+
+.wpext-btn--primary {
+	background: var(--wpext-primary);
+	color: #ffffff;
+}
+
+.wpext-btn--primary:hover {
+	background: var(--wpext-primary-dark);
+	color: #ffffff;
+	transform: translateY(-1px);
+}
+
+.wpext-btn--secondary {
+	background: transparent;
+	color: var(--wpext-text);
+	border: 2px solid var(--wpext-border);
+}
+
+.wpext-btn--secondary:hover {
+	border-color: var(--wpext-primary);
+	color: var(--wpext-primary);
+}
+
+.wpext-btn--white {
+	background: #ffffff;
+	color: var(--wpext-primary);
+}
+
+.wpext-btn--white:hover {
+	background: var(--wpext-bg-alt);
+	color: var(--wpext-primary-dark);
+}
+
+.wpext-block {
+	box-sizing: border-box;
+}
+
+.wpext-block *,
+.wpext-block *::before,
+.wpext-block *::after {
+	box-sizing: inherit;
+}

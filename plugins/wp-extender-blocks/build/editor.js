@@ -1,0 +1,1 @@
+(()=>{"use strict";const e=window.wp.i18n;window.wp.components,window.ReactJSXRuntime,(0,e.__)("Primary","wp-extender-blocks"),(0,e.__)("Primary Dark","wp-extender-blocks"),(0,e.__)("Secondary","wp-extender-blocks"),(0,e.__)("White","wp-extender-blocks"),(0,e.__)("Gray 50","wp-extender-blocks"),(0,e.__)("Gray 800","wp-extender-blocks"),window.wp.blockEditor})();

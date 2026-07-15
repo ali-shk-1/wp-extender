@@ -1,0 +1,41 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/plugin-card",
+	"version": "1.0.0",
+	"title": "Plugin Card",
+	"category": "wpext",
+	"icon": "admin-plugins",
+	"description": "Card showcasing a WordPress plugin with icon, version and download link.",
+	"keywords": ["plugin", "card", "download"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"pluginName": { "type": "string", "default": "WP Extender Pro" },
+		"title": { "type": "string", "default": "" },
+		"description": { "type": "string", "default": "Extend WordPress with powerful tools designed to work seamlessly together." },
+		"version": { "type": "string", "default": "1.0.0" },
+		"category": { "type": "string", "default": "Productivity" },
+		"imageUrl": { "type": "string", "default": "" },
+		"imageId": { "type": "number", "default": 0 },
+		"downloadUrl": { "type": "string", "default": "#" },
+		"buttonText": { "type": "string", "default": "Download" },
+		"price": { "type": "string", "default": "Free" },
+		"rating": { "type": "number", "default": 5 },
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"textColor": { "type": "string", "default": "#1f2937" },
+		"borderRadius": { "type": "string", "default": "12" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "32", "right": "32", "bottom": "32", "left": "32" }
+		}
+	},
+	"supports": {
+		"align": ["wide"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/PluginCard/index.js",
+	"editorStyle": "file:../../build/Blocks/PluginCard/index.css",
+	"style": "file:../../build/Blocks/PluginCard/style-index.css",
+	"render": "file:./render.php"
+}

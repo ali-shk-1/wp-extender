@@ -1,0 +1,64 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/featured-products",
+	"version": "1.0.0",
+	"title": "Featured Products",
+	"category": "wpext",
+	"icon": "grid-view",
+	"description": "Product cards grid with 2, 3, or 4 columns per row.",
+	"keywords": ["products", "plugins", "grid", "shop"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"badge": { "type": "string", "default": "OUR PRODUCTS" },
+		"title": { "type": "string", "default": "Our Featured Products" },
+		"description": { "type": "string", "default": "" },
+		"columns": { "type": "number", "default": 3 },
+		"source": { "type": "string", "default": "manual" },
+		"perPage": { "type": "number", "default": 6 },
+		"buttonLabel": { "type": "string", "default": "Explore Now" },
+		"items": {
+			"type": "array",
+			"default": [
+				{
+					"title": "3D Viewer",
+					"description": "Display 3D models with an interactive viewer for WordPress.",
+					"imageUrl": "",
+					"icon": "📦",
+					"iconBg": "#7c5cfc",
+					"buttonUrl": "#"
+				},
+				{
+					"title": "HTML5 Video Player",
+					"description": "Beautiful, responsive video player for your WordPress site.",
+					"imageUrl": "",
+					"icon": "▶",
+					"iconBg": "#720eec",
+					"buttonUrl": "#"
+				},
+				{
+					"title": "PDF Poster",
+					"description": "Embed and display PDF documents beautifully on any page.",
+					"imageUrl": "",
+					"icon": "📄",
+					"iconBg": "#9b7bfa",
+					"buttonUrl": "#"
+				}
+			]
+		},
+		"backgroundColor": { "type": "string", "default": "#f9fafb" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		}
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/FeaturedProducts/index.js",
+	"editorStyle": "file:../../build/Blocks/FeaturedProducts/index.css",
+	"style": "file:../../build/Blocks/FeaturedProducts/style-index.css",
+	"render": "file:./render.php"
+}

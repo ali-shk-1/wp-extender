@@ -1,0 +1,39 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/product-card",
+	"version": "1.0.0",
+	"title": "Product Card",
+	"category": "wpext-woocommerce",
+	"icon": "products",
+	"description": "Highlight a single WooCommerce product or custom product info.",
+	"keywords": ["woocommerce", "product", "card"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"productId": { "type": "number", "default": 0 },
+		"title": { "type": "string", "default": "" },
+		"description": { "type": "string", "default": "" },
+		"badge": { "type": "string", "default": "" },
+		"imageUrl": { "type": "string", "default": "" },
+		"imageId": { "type": "number", "default": 0 },
+		"buttonText": { "type": "string", "default": "Buy Now" },
+		"buttonUrl": { "type": "string", "default": "" },
+		"showPrice": { "type": "boolean", "default": true },
+		"showRating": { "type": "boolean", "default": true },
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"borderRadius": { "type": "string", "default": "12" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "32", "right": "32", "bottom": "32", "left": "32" }
+		}
+	},
+	"supports": {
+		"align": ["wide"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../../build/Blocks/WooCommerce/ProductCard/index.js",
+	"editorStyle": "file:../../../build/Blocks/WooCommerce/ProductCard/index.css",
+	"style": "file:../../../build/Blocks/WooCommerce/ProductCard/style-index.css",
+	"render": "file:./render.php"
+}

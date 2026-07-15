@@ -1,0 +1,98 @@
+.wpext-block--dynamic-hero {
+	position: relative;
+	overflow: hidden;
+	background: linear-gradient(135deg, #0f1424 0%, #1a1f35 50%, #0f1424 100%) !important;
+}
+
+.wpext-block--dynamic-hero::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	background: radial-gradient(ellipse at 70% 50%, rgba(157, 104, 248, 0.12) 0%, transparent 60%);
+	pointer-events: none;
+}
+
+.wpext-dynamic-hero__inner {
+	position: relative;
+	display: grid;
+	grid-template-columns: 1fr 1.1fr;
+	gap: 48px;
+	align-items: center;
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.wpext-dynamic-hero__title {
+	font-size: clamp(1.75rem, 4vw, 2.75rem);
+	font-weight: 800;
+	line-height: 1.2;
+	margin: 0 0 24px;
+	color: #fff;
+}
+
+.wpext-dynamic-hero__highlight {
+	display: inline;
+}
+
+.wpext-dynamic-hero__description {
+	font-size: 1.05rem;
+	line-height: 1.7;
+	color: rgba(255, 255, 255, 0.72);
+	margin: 0 0 32px;
+	max-width: 480px;
+}
+
+.wpext-dynamic-hero__btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 14px 28px;
+	border-radius: 999px;
+	color: #fff !important;
+	font-weight: 600;
+	font-size: 0.95rem;
+	text-decoration: none;
+	transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.wpext-dynamic-hero__btn:hover {
+	opacity: 0.92;
+	transform: translateY(-1px);
+	color: #fff !important;
+}
+
+.wpext-dynamic-hero__visual {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.wpext-dynamic-hero__image {
+	max-width: 100%;
+	height: auto;
+	border-radius: 12px;
+	box-shadow: 0 24px 64px rgba(0, 0, 0, 0.4);
+}
+
+.wpext-dynamic-hero__image-placeholder {
+	width: 100%;
+	min-height: 280px;
+	background: rgba(255, 255, 255, 0.06);
+	border: 2px dashed rgba(255, 255, 255, 0.2);
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: rgba(255, 255, 255, 0.4);
+	font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+	.wpext-dynamic-hero__inner {
+		grid-template-columns: 1fr;
+	}
+
+	.wpext-dynamic-hero__description {
+		max-width: none;
+	}
+}

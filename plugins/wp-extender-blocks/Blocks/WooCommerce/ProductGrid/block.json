@@ -1,0 +1,38 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/product-grid",
+	"version": "1.0.0",
+	"title": "Product Grid",
+	"category": "wpext-woocommerce",
+	"icon": "cart",
+	"description": "Display a grid of WooCommerce products.",
+	"keywords": ["woocommerce", "products", "shop", "grid"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "Our Products" },
+		"description": { "type": "string", "default": "" },
+		"columns": { "type": "number", "default": 3 },
+		"perPage": { "type": "number", "default": 6 },
+		"orderby": { "type": "string", "default": "date" },
+		"order": { "type": "string", "default": "DESC" },
+		"category": { "type": "string", "default": "" },
+		"onSale": { "type": "boolean", "default": false },
+		"showPrice": { "type": "boolean", "default": true },
+		"showButton": { "type": "boolean", "default": true },
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "60", "right": "24", "bottom": "60", "left": "24" }
+		}
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../../build/Blocks/WooCommerce/ProductGrid/index.js",
+	"editorStyle": "file:../../../build/Blocks/WooCommerce/ProductGrid/index.css",
+	"style": "file:../../../build/Blocks/WooCommerce/ProductGrid/style-index.css",
+	"render": "file:./render.php"
+}

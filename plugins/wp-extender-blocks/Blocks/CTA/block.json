@@ -1,0 +1,35 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/cta",
+	"version": "1.0.0",
+	"title": "CTA",
+	"category": "wpext",
+	"icon": "megaphone",
+	"description": "Call-to-action banner with title, description and button.",
+	"keywords": ["cta", "call to action", "banner"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "Let's Build the Future Together" },
+		"description": { "type": "string", "default": "If you care about thoughtful design, performance, and empowering others — you'll feel right at home." },
+		"buttonText": { "type": "string", "default": "Get Started" },
+		"buttonUrl": { "type": "string", "default": "#" },
+		"backgroundColor": { "type": "string", "default": "#7c5cfc" },
+		"textColor": { "type": "string", "default": "#ffffff" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "64", "right": "32", "bottom": "64", "left": "32" }
+		},
+		"borderRadius": { "type": "string", "default": "16" },
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/CTA/index.js",
+	"editorStyle": "file:../../build/Blocks/CTA/index.css",
+	"style": "file:../../build/Blocks/CTA/style-index.css",
+	"render": "file:./render.php"
+}

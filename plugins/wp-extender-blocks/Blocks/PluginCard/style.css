@@ -1,0 +1,89 @@
+.wpext-block--plugin-card {
+	border: 1px solid var(--wpext-border, #e5e7eb);
+	box-shadow: var(--wpext-shadow, 0 4px 24px rgba(0, 0, 0, 0.06));
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wpext-block--plugin-card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__icon {
+	width: 64px;
+	height: 64px;
+	margin-bottom: 20px;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__icon img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	border-radius: 12px;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__icon--placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--wpext-bg-alt, #f9fafb);
+	border-radius: 12px;
+	font-size: 2rem;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__meta {
+	display: flex;
+	gap: 12px;
+	margin-bottom: 12px;
+	font-size: 0.8rem;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__category {
+	color: var(--wpext-primary, #7c5cfc);
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__version {
+	color: var(--wpext-text-muted, #6b7280);
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__title {
+	font-size: 1.375rem;
+	font-weight: 700;
+	margin: 0 0 8px;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__description {
+	font-size: 0.95rem;
+	color: var(--wpext-text-muted, #6b7280);
+	line-height: 1.6;
+	margin: 0 0 16px;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__rating {
+	margin-bottom: 20px;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__star {
+	color: #d1d5db;
+	font-size: 1.1rem;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__star.is-filled {
+	color: #f59e0b;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.wpext-block--plugin-card .wpext-plugin-card__price {
+	font-size: 1.25rem;
+	font-weight: 700;
+	color: var(--wpext-primary, #7c5cfc);
+}

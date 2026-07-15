@@ -1,0 +1,5 @@
+.wpext-block--container.is-selected .wpext-container__inner {
+	outline: 2px dashed var(--wpext-primary, #7c5cfc);
+	outline-offset: 4px;
+	min-height: 48px;
+}

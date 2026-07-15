@@ -1,0 +1,42 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/features",
+	"version": "1.0.0",
+	"title": "Features",
+	"category": "wpext",
+	"icon": "grid-view",
+	"description": "Grid of feature items with icons, titles and descriptions.",
+	"keywords": ["features", "grid", "icons"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "The Ecosystem That Is Growth-ready by Default" },
+		"subtitle": { "type": "string", "default": "" },
+		"description": { "type": "string", "default": "No compatibility gaps. No plugin conflicts. Just smooth scaling." },
+		"columns": { "type": "number", "default": 3 },
+		"items": {
+			"type": "array",
+			"default": [
+				{ "icon": "⚡", "title": "Built for Everyone", "description": "Built for solopreneurs, businesses & agencies." },
+				{ "icon": "🔄", "title": "Always Improving", "description": "Tools that improve with time, not get outdated." },
+				{ "icon": "🔗", "title": "Works Together", "description": "Works beautifully together because it was built that way." }
+			]
+		},
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"textColor": { "type": "string", "default": "#1f2937" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		},
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/Features/index.js",
+	"editorStyle": "file:../../build/Blocks/Features/index.css",
+	"style": "file:../../build/Blocks/Features/style-index.css",
+	"render": "file:./render.php"
+}

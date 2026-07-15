@@ -1,0 +1,43 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/quality-features",
+	"version": "1.0.0",
+	"title": "Quality Features",
+	"category": "wpext",
+	"icon": "awards",
+	"description": "Four-column feature cards with icons, titles and descriptions.",
+	"keywords": ["features", "quality", "cards", "grid"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"titleLine1": { "type": "string", "default": "The Home Of Quality" },
+		"titleLine2": { "type": "string", "default": "WordPress Resources" },
+		"accentColor": { "type": "string", "default": "#5b9fd4" },
+		"columns": { "type": "number", "default": 4 },
+		"items": {
+			"type": "array",
+			"default": [
+				{ "icon": "💰", "imageUrl": "", "imageId": 0, "title": "No Risk, Double Guarantee", "description": "We offer a 14 Days Money Back Guarantee. If you don't like any of our products." },
+				{ "icon": "🚀", "imageUrl": "", "imageId": 0, "title": "Ongoing Updates, Constant Development", "description": "We make sure our products are always up-to-date and we have a long roadmap of features to add." },
+				{ "icon": "💵", "imageUrl": "", "imageId": 0, "title": "Flexible Prices, No Surprises", "description": "We let you choose the best licensing for your need. Never pay extra!" },
+				{ "icon": "💬", "imageUrl": "", "imageId": 0, "title": "Friendly Support", "description": "We do heavily invest in making sure our users and customers get the support they need 24/7" }
+			]
+		},
+		"backgroundColor": { "type": "string", "default": "#faf9f7" },
+		"textColor": { "type": "string", "default": "#1f2937" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		},
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/QualityFeatures/index.js",
+	"editorStyle": "file:../../build/Blocks/QualityFeatures/index.css",
+	"style": "file:../../build/Blocks/QualityFeatures/style-index.css",
+	"render": "file:./render.php"
+}

@@ -1,0 +1,44 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "wpext/press-logos",
+	"version": "1.0.0",
+	"title": "Press Logos",
+	"category": "wpext",
+	"icon": "megaphone",
+	"description": "Text on the left with a hub of publication logos on the right.",
+	"keywords": ["press", "logos", "media", "testimonials"],
+	"textdomain": "wp-extender-blocks",
+	"attributes": {
+		"title": { "type": "string", "default": "The Word is Out" },
+		"description": { "type": "string", "default": "Our solutions help over 6 million small business. We are privileged to get acknowledgment and featured in top publications in the industry" },
+		"centerImageUrl": { "type": "string", "default": "" },
+		"centerImageId": { "type": "number", "default": 0 },
+		"centerImageAlt": { "type": "string", "default": "WP Extender" },
+		"logos": {
+			"type": "array",
+			"default": [
+				{ "imageUrl": "", "imageId": 0, "imageAlt": "wplift" },
+				{ "imageUrl": "", "imageId": 0, "imageAlt": "WP Blog" },
+				{ "imageUrl": "", "imageId": 0, "imageAlt": "Tidy Repo" },
+				{ "imageUrl": "", "imageId": 0, "imageAlt": "aThemes" }
+			]
+		},
+		"backgroundColor": { "type": "string", "default": "#ffffff" },
+		"textColor": { "type": "string", "default": "#1f2937" },
+		"padding": {
+			"type": "object",
+			"default": { "top": "80", "right": "24", "bottom": "80", "left": "24" }
+		},
+		"align": { "type": "string", "default": "center" }
+	},
+	"supports": {
+		"align": ["wide", "full"],
+		"anchor": true,
+		"html": false
+	},
+	"editorScript": "file:../../build/Blocks/PressLogos/index.js",
+	"editorStyle": "file:../../build/Blocks/PressLogos/index.css",
+	"style": "file:../../build/Blocks/PressLogos/style-index.css",
+	"render": "file:./render.php"
+}
